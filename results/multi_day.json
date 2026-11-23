@@ -1,0 +1,289 @@
+[
+  {
+    "day": "2026-11-22",
+    "stress": "moderate",
+    "window": "soon",
+    "concepts": [
+      {
+        "name": "Conditional probability",
+        "difficulty": "hard",
+        "correct": 0,
+        "questions": 1
+      },
+      {
+        "name": "Bayesian networks",
+        "difficulty": "hard",
+        "correct": 0,
+        "questions": 1
+      },
+      {
+        "name": "Expected utility",
+        "difficulty": "hard",
+        "correct": 0,
+        "questions": 1
+      }
+    ],
+    "mastery": [
+      0.10526315789473684,
+      0.10526315789473684,
+      0.10526315789473684
+    ],
+    "scores": [
+      {
+        "action": "rest",
+        "pass_probability": 0.27789473684210525,
+        "high_stress": 0.1,
+        "utility": 24.589473684210525,
+        "feasible": true
+      },
+      {
+        "action": "light",
+        "pass_probability": 0.4176943157894737,
+        "high_stress": 0.14,
+        "utility": 35.78943157894737,
+        "feasible": true
+      },
+      {
+        "action": "moderate",
+        "pass_probability": 0.5193667368421053,
+        "high_stress": 0.28,
+        "utility": 39.97667368421053,
+        "feasible": true
+      },
+      {
+        "action": "intensive",
+        "pass_probability": 0.6019755789473684,
+        "high_stress": 0.61,
+        "utility": 33.177557894736836,
+        "feasible": true
+      }
+    ],
+    "selected": "moderate",
+    "status": "scheduled",
+    "event": {
+      "id": "641dc55656d60485661fca169ea9077f3930930345443d41b26c490507c35b1e",
+      "summary": "COSC 329 | Moderate | Conditional probability",
+      "description": "Two cycles of 50 minutes of practice and a 10-minute break. Work in this order: Conditional probability, Bayesian networks, Expected utility",
+      "start": {
+        "dateTime": "2026-11-22T11:00:00-07:00",
+        "timeZone": "America/Vancouver"
+      },
+      "end": {
+        "dateTime": "2026-11-22T13:00:00-07:00",
+        "timeZone": "America/Vancouver"
+      }
+    }
+  },
+  {
+    "day": "2026-11-23",
+    "stress": "high",
+    "window": "urgent",
+    "concepts": [
+      {
+        "name": "Conditional probability",
+        "difficulty": "hard",
+        "correct": 0,
+        "questions": 1
+      },
+      {
+        "name": "Bayesian networks",
+        "difficulty": "hard",
+        "correct": 0,
+        "questions": 1
+      },
+      {
+        "name": "Expected utility",
+        "difficulty": "hard",
+        "correct": 0,
+        "questions": 1
+      }
+    ],
+    "mastery": [
+      0.10526315789473684,
+      0.10526315789473684,
+      0.10526315789473684
+    ],
+    "scores": [
+      {
+        "action": "rest",
+        "pass_probability": 0.27789473684210525,
+        "high_stress": 0.32,
+        "utility": 17.549473684210525,
+        "feasible": true
+      },
+      {
+        "action": "light",
+        "pass_probability": 0.35978147368421065,
+        "high_stress": 0.51,
+        "utility": 18.158147368421062,
+        "feasible": true
+      },
+      {
+        "action": "moderate",
+        "pass_probability": 0.4234711578947369,
+        "high_stress": 0.75,
+        "utility": 15.34711578947369,
+        "feasible": true
+      },
+      {
+        "action": "intensive",
+        "pass_probability": 0.4992922105263158,
+        "high_stress": 0.95,
+        "utility": 12.029221052631577,
+        "feasible": true
+      }
+    ],
+    "selected": "light",
+    "status": "scheduled",
+    "event": {
+      "id": "a94ddd3ed5216fe30417928ccbce06ffb3b9f4749b1116632914dd65161a8ad1",
+      "summary": "COSC 329 | Light | Conditional probability",
+      "description": "50 minutes of review and 10 minutes of recall. Work in this order: Conditional probability, Bayesian networks, Expected utility",
+      "start": {
+        "dateTime": "2026-11-23T09:00:00-07:00",
+        "timeZone": "America/Vancouver"
+      },
+      "end": {
+        "dateTime": "2026-11-23T10:00:00-07:00",
+        "timeZone": "America/Vancouver"
+      }
+    }
+  },
+  {
+    "day": "2026-11-24",
+    "stress": "low",
+    "window": "urgent",
+    "concepts": [
+      {
+        "name": "Conditional probability",
+        "difficulty": "hard",
+        "correct": 3,
+        "questions": 3
+      },
+      {
+        "name": "Bayesian networks",
+        "difficulty": "hard",
+        "correct": 3,
+        "questions": 3
+      },
+      {
+        "name": "Expected utility",
+        "difficulty": "hard",
+        "correct": 3,
+        "questions": 3
+      }
+    ],
+    "mastery": [
+      0.9678638941398866,
+      0.9678638941398866,
+      0.9678638941398866
+    ],
+    "scores": [
+      {
+        "action": "rest",
+        "pass_probability": 0.916219281663516,
+        "high_stress": 0.03,
+        "utility": 90.6619281663516,
+        "feasible": true
+      },
+      {
+        "action": "light",
+        "pass_probability": 0.9388400756143667,
+        "high_stress": 0.05,
+        "utility": 90.78400756143667,
+        "feasible": true
+      },
+      {
+        "action": "moderate",
+        "pass_probability": 0.9564340264650283,
+        "high_stress": 0.12,
+        "utility": 88.80340264650283,
+        "feasible": true
+      },
+      {
+        "action": "intensive",
+        "pass_probability": 0.9773792060491493,
+        "high_stress": 0.4,
+        "utility": 77.43792060491494,
+        "feasible": true
+      }
+    ],
+    "selected": "light",
+    "status": "scheduled",
+    "event": {
+      "id": "2344d9655f1d2611591f0ae1760ed7868a0d40a00f2dd30c6626b085bddc3ba4",
+      "summary": "COSC 329 | Light | Conditional probability",
+      "description": "50 minutes of review and 10 minutes of recall. Work in this order: Conditional probability, Bayesian networks, Expected utility",
+      "start": {
+        "dateTime": "2026-11-24T09:00:00-07:00",
+        "timeZone": "America/Vancouver"
+      },
+      "end": {
+        "dateTime": "2026-11-24T10:00:00-07:00",
+        "timeZone": "America/Vancouver"
+      }
+    }
+  },
+  {
+    "day": "2026-11-25",
+    "stress": "low",
+    "window": "urgent",
+    "concepts": [
+      {
+        "name": "Conditional probability",
+        "difficulty": "hard",
+        "correct": 3,
+        "questions": 3
+      },
+      {
+        "name": "Bayesian networks",
+        "difficulty": "hard",
+        "correct": 3,
+        "questions": 3
+      },
+      {
+        "name": "Expected utility",
+        "difficulty": "hard",
+        "correct": 3,
+        "questions": 3
+      }
+    ],
+    "mastery": [
+      0.9678638941398866,
+      0.9678638941398866,
+      0.9678638941398866
+    ],
+    "scores": [
+      {
+        "action": "rest",
+        "pass_probability": 0.916219281663516,
+        "high_stress": 0.03,
+        "utility": 90.6619281663516,
+        "feasible": true
+      },
+      {
+        "action": "light",
+        "pass_probability": 0.9388400756143667,
+        "high_stress": 0.05,
+        "utility": 90.78400756143667,
+        "feasible": false
+      },
+      {
+        "action": "moderate",
+        "pass_probability": 0.9564340264650283,
+        "high_stress": 0.12,
+        "utility": 88.80340264650283,
+        "feasible": false
+      },
+      {
+        "action": "intensive",
+        "pass_probability": 0.9773792060491493,
+        "high_stress": 0.4,
+        "utility": 77.43792060491494,
+        "feasible": false
+      }
+    ],
+    "selected": "rest",
+    "status": "no study slot"
+  }
+]

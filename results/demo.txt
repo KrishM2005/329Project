@@ -1,0 +1,9 @@
+Struggling       intensive  COSC 329 | Intensive | Conditional probability
+Advanced         rest       No event
+Overloaded       light      COSC 329 | Light | Conditional probability
+Imminent         moderate   COSC 329 | Moderate | Conditional probability
+Time to prepare  light      COSC 329 | Light | Conditional probability
+Control easy     light      COSC 329 | Light | Conditional probability
+One harder       moderate   COSC 329 | Moderate | Conditional probability
+Later exam       light      COSC 329 | Light | Conditional probability
+Improved quiz    light      COSC 329 | Light | Conditional probability

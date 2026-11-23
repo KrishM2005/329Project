@@ -1,0 +1,8 @@
+digraph Study {
+ graph [rankdir=TB, bgcolor=white, nodesep=.3, ranksep=.4];
+ node [shape=box, style=rounded, fontname="Arial"];
+ {rank=same; D1;D2;D3;}
+ {rank=same; M1;M2;M3;Stress;Window;Action;}
+ D1->M1;D2->M2;D3->M3;
+ M1->Pass;M2->Pass;M3->Pass;Stress->Pass;Window->Pass;Action->Pass;
+}

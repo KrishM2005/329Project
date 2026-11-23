@@ -1,0 +1,61 @@
+{
+  "course": "COSC 329",
+  "timezone": "America/Vancouver",
+  "mock_now": "2026-11-22T09:00:00-07:00",
+  "exam": "2026-11-25T09:00:00-07:00",
+  "stress": "moderate",
+  "concepts": [
+    {
+      "name": "Conditional probability",
+      "difficulty": "hard",
+      "correct": 0,
+      "questions": 1
+    },
+    {
+      "name": "Bayesian networks",
+      "difficulty": "hard",
+      "correct": 0,
+      "questions": 1
+    },
+    {
+      "name": "Expected utility",
+      "difficulty": "hard",
+      "correct": 0,
+      "questions": 1
+    }
+  ],
+  "mock_busy": [
+    [
+      "2026-11-22T09:00:00-07:00",
+      "2026-11-22T11:00:00-07:00"
+    ]
+  ],
+  "updates": {
+    "2026-11-23": {
+      "stress": "high"
+    },
+    "2026-11-24": {
+      "concepts": [
+        {
+          "name": "Conditional probability",
+          "difficulty": "hard",
+          "correct": 3,
+          "questions": 3
+        },
+        {
+          "name": "Bayesian networks",
+          "difficulty": "hard",
+          "correct": 3,
+          "questions": 3
+        },
+        {
+          "name": "Expected utility",
+          "difficulty": "hard",
+          "correct": 3,
+          "questions": 3
+        }
+      ],
+      "stress": "low"
+    }
+  }
+}
