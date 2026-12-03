@@ -3,10 +3,10 @@ Given one exam, three concept quizzes and a stress check-in, this command-line a
 
 **Project status.** The proposed one-person features are implemented: three difficulty and mastery estimates, exact Bayesian inference, action-specific expected utility, conflict-aware bookings, dated updates, and scenario comparisons. All four actions occur in the nine fictional cases. The mock workflow has been exercised end to end. The Google adapter passed request/response tests with a test double. Live OAuth consent and a real event insertion remain unverified. The model uses handcrafted probabilities and no training data.
 
-**Start here.** Read Report.pdf for the mathematics, experiments and test results. Checklist.md records the original deficiencies and the final evidence. Presentation.md provides a four-minute walkthrough.
+**Start here.** Read [the report](Report.pdf) for the model, experiments, and test results. The [rubric checklist](Checklist.md) maps the requirements to evidence, and the [demo outline](Presentation.md) provides a four-minute walkthrough.
 
 ## Run on Windows
-Install 64-bit Python 3.12, unzip the project, and open a terminal in the folder containing planner.py. PowerShell commands:
+Install 64-bit Python 3.12, then clone this repository or extract the project ZIP. Open a terminal in the folder containing `planner.py`. PowerShell commands:
 
     py -3.12 -m venv .venv
     .\.venv\Scripts\python -m pip install -r requirements.txt
@@ -82,6 +82,6 @@ A midnight exam previously made a multi-day run fail after earlier days had been
 | results/sensitivity.csv | Probabilities, utilities and selection for all four weights and actions |
 | results/tests.txt, results/tests-core.txt, results/environment.txt | Full test transcript, core-only summary, resolved dependencies |
 
-## Submission and source access
+## Report and reproducibility
 
-Upload Report.pdf to the Canvas PDF submission field. The private repository is https://github.com/KrishM2005/329Project. Give the grader read access if using that link. The PDF also includes the runnable source and evidence in an attachment named StudyPlanner-source.zip. Download the original PDF and use a desktop PDF reader’s Attachments pane to save it; extract it and open README.md. The embedded package omits the two report files to avoid nesting the report inside itself. The separate full distribution ZIP includes the source, report and editable document. If course settings or reader security block attachments, provide the ZIP through an instructor-approved channel or use the private repository with access granted.
+The [project report](Report.pdf) explains the Bayesian model, sample decisions, and test results. After setup, run `python demo.py` to try the planner in mock-calendar mode or `python reproduce.py` to regenerate the experiments. Neither needs a Google account. Use the virtual environment’s Python as shown above.
